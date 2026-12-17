@@ -1,0 +1,15 @@
+node_modules/
+dist/
+pkg/
+*.tgz
+*.log
+.DS_Store
+.env
+.env.*
+.npmrc
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+.pnp.*
+coverage/

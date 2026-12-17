@@ -1,0 +1,35 @@
+{
+  "name": "companion-module-petefealey-specteraswitch",
+  "version": "0.1.6",
+  "private": true,
+  "description": "Bitfocus Companion control for Spectera Switch",
+  "main": "dist/main.js",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/peterfealey/companion-module-petefealey-specteraswitch.git"
+  },
+  "bugs": "https://github.com/peterfealey/companion-module-petefealey-specteraswitch/issues",
+  "engines": {
+    "node": "^22.22 || ^26.13"
+  },
+  "scripts": {
+    "build": "node scripts/prepare-tools.mjs && tsc -p tsconfig.json",
+    "check": "companion-module-check",
+    "test": "yarn build && node --test test/*.test.mjs",
+    "package": "yarn build && node scripts/package.mjs"
+  },
+  "dependencies": {
+    "@companion-module/base": "2.2.2"
+  },
+  "devDependencies": {
+    "@companion-module/tools": "3.2.1",
+    "@types/node": "^22.20.0",
+    "typescript": "~6.0.3"
+  },
+  "packageManager": "yarn@4.18.1",
+  "resolutions": {
+    "tar": "^8.1.5"
+  }
+}

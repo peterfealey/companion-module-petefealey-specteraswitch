@@ -1,0 +1,19 @@
+{
+  "$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+  "type": "connection",
+  "id": "petefealey-specteraswitch",
+  "name": "Pete Fealey: Spectera Switch",
+  "shortname": "Spectera Switch",
+  "description": "Guitar switching, multi-pack PFL following and spare pack replacement through Spectera Switch for macOS",
+  "version": "0.1.6",
+  "isPrerelease": false,
+  "license": "MIT",
+  "repository": "git+https://github.com/peterfealey/companion-module-petefealey-specteraswitch.git",
+  "bugs": "https://github.com/peterfealey/companion-module-petefealey-specteraswitch/issues",
+  "maintainers": [{ "name": "Peter Fealey" }],
+  "runtime": { "type": "node22", "api": "nodejs-ipc", "apiVersion": "2.2.2", "entrypoint": "../dist/main.js" },
+  "legacyIds": [],
+  "manufacturer": "Pete Fealey",
+  "products": ["Spectera Switch"],
+  "keywords": ["Spectera", "SEK", "PFL", "guitar", "monitor", "spare"]
+}
