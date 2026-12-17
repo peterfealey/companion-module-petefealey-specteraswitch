@@ -14,7 +14,7 @@ app's local HTTP API, not directly to a Sennheiser Base Station.
 
 ## Installation
 
-**Catalogue status: not yet listed; submission is being prepared.** Until
+**Catalogue status: repository requested; awaiting Bitfocus review.** Until
 Bitfocus approves a release, import `petefealey-specteraswitch-0.1.6.tgz` from
 the module's [GitHub releases](https://github.com/peterfealey/companion-module-petefealey-specteraswitch/releases)
 using Companion's **Modules** page, then add **Pete Fealey: Spectera Switch**
